@@ -341,6 +341,40 @@
       font-size: 1.05rem;
     }
 
+    /* Achievements Section */
+    .achievement-card {
+      padding: 2.5rem;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      gap: 2.5rem;
+    }
+
+    .achievement-img {
+      width: 100%;
+      max-width: 280px;
+      height: auto;
+      border-radius: 14px;
+      border: 2px solid var(--glass-border);
+      box-shadow: var(--glass-shadow);
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .achievement-content {
+      flex: 1;
+    }
+
+    .achievement-content h3 {
+      font-size: 1.75rem;
+      margin-top: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .achievement-content p {
+      font-size: 1.1rem;
+    }
+
     /* Contact Section */
     .contact-container {
       text-align: center;
@@ -409,6 +443,16 @@
         flex-wrap: wrap;
         justify-content: center;
       }
+
+      .achievement-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem;
+      }
+
+      .achievement-content .tag-container {
+        justify-content: center;
+      }
     }
   </style>
 </head>
@@ -431,6 +475,7 @@
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#achievements">Achievements</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -551,6 +596,25 @@
     </div>
   </section>
 
+  <!-- Achievements Section -->
+  <section id="achievements" class="fade-in">
+    <h2 class="section-title">Achievements</h2>
+    <div class="achievement-card glass-panel">
+      <img src="images/mpower-best-performer.jpg"
+        alt="Annsteve Jaison recognized as Best Performer in the MPower Program at Rajagiri College of Social Sciences"
+        class="achievement-img">
+      <div class="achievement-content">
+        <div class="tag-container">
+          <span class="tag">🏅 Best Performer</span>
+          <span class="tag">MPower Program</span>
+        </div>
+        <h3>Best Performer – MPower Program</h3>
+        <p>Honored to be recognized as the <strong>Best Performer</strong> in the MPower Program at Rajagiri College of
+          Social Sciences! 🏅</p>
+      </div>
+    </div>
+  </section>
+
   <!-- Contact Section -->
   <section id="contact" class="fade-in">
     <h2 class="section-title">Contact & Info</h2>
@@ -614,7 +678,7 @@
 
     // Guided Journey Feature
     function startJourney() {
-      const sections = ['about', 'skills', 'projects', 'contact'];
+      const sections = ['about', 'skills', 'projects', 'achievements', 'contact'];
       let delay = 0;
 
       sections.forEach((id) => {
