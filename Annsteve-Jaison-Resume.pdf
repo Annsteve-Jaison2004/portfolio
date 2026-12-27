@@ -1,0 +1,448 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Annots [8 0 R 9 0 R 10 0 R] /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+7 0 obj
+<< /Length 6953 >>
+stream
+0.060 0.090 0.160 rg
+BT
+/F2 20.00 Tf
+1 0 0 1 222.64 790.00 Tm
+(Annsteve Jaison) Tj
+ET
+0.180 0.240 0.340 rg
+BT
+/F2 11.50 Tf
+1 0 0 1 220.01 771.00 Tm
+(Python Full Stack Developer) Tj
+ET
+0.300 0.360 0.450 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 243.54 756.00 Tm
+(Ernakulam, Kerala, India) Tj
+ET
+0.110 0.310 0.850 rg
+BT
+/F2 9.50 Tf
+1 0 0 1 162.17 741.00 Tm
+(GitHub) Tj
+ET
+0.350 0.410 0.500 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 189.53 741.00 Tm
+(   |   ) Tj
+ET
+0.110 0.310 0.850 rg
+BT
+/F2 9.50 Tf
+1 0 0 1 217.46 741.00 Tm
+(LinkedIn) Tj
+ET
+0.350 0.410 0.500 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 253.94 741.00 Tm
+(   |   ) Tj
+ET
+0.110 0.310 0.850 rg
+BT
+/F2 9.50 Tf
+1 0 0 1 281.87 741.00 Tm
+(Portfolio \(www.annstevejaison.com\)) Tj
+ET
+0.110 0.310 0.850 rg
+BT
+/F2 12.00 Tf
+1 0 0 1 50.00 721.00 Tm
+(Professional Summary) Tj
+ET
+0.110 0.310 0.850 RG
+0.9 w
+50.00 716.00 m 545.28 716.00 l S
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 50.00 701.00 Tm
+(Motivated Python Full Stack Developer with knowledge of developing web applications using) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 50.00 687.50 Tm
+(Python, Django, React.js, REST APIs, and MySQL. Skilled in CRUD operations, API integration,) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 50.00 674.00 Tm
+(authentication, database management, and responsive UI development. Practical experience with) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 50.00 660.50 Tm
+(AWS services including EC2, S3, and RDS. Interested in building scalable, secure, and) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 50.00 647.00 Tm
+(user-friendly web applications.) Tj
+ET
+0.110 0.310 0.850 rg
+BT
+/F2 12.00 Tf
+1 0 0 1 50.00 624.50 Tm
+(Technical Skills) Tj
+ET
+0.110 0.310 0.850 RG
+0.9 w
+50.00 619.50 m 545.28 619.50 l S
+0.060 0.090 0.160 rg
+BT
+/F2 9.70 Tf
+1 0 0 1 50.00 604.50 Tm
+(Programming Languages: ) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 163.55 604.50 Tm
+(Python, JavaScript, C, Java) Tj
+ET
+0.060 0.090 0.160 rg
+BT
+/F2 9.70 Tf
+1 0 0 1 50.00 590.30 Tm
+(Frontend: ) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 100.50 590.30 Tm
+(HTML5, CSS3, Bootstrap 5, React.js, Tailwind CSS) Tj
+ET
+0.060 0.090 0.160 rg
+BT
+/F2 9.70 Tf
+1 0 0 1 50.00 576.10 Tm
+(Backend: ) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 95.65 576.10 Tm
+(Django, Django REST Framework, RESTful API Development) Tj
+ET
+0.060 0.090 0.160 rg
+BT
+/F2 9.70 Tf
+1 0 0 1 50.00 561.90 Tm
+(Databases: ) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 105.35 561.90 Tm
+(MySQL, MongoDB, Oracle Database) Tj
+ET
+0.060 0.090 0.160 rg
+BT
+/F2 9.70 Tf
+1 0 0 1 50.00 547.70 Tm
+(Cloud Technologies: ) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 149.00 547.70 Tm
+(AWS EC2, AWS S3, AWS RDS) Tj
+ET
+0.060 0.090 0.160 rg
+BT
+/F2 9.70 Tf
+1 0 0 1 50.00 533.50 Tm
+(Authentication: ) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 129.60 533.50 Tm
+(JWT Authentication, Django Allauth) Tj
+ET
+0.060 0.090 0.160 rg
+BT
+/F2 9.70 Tf
+1 0 0 1 50.00 519.30 Tm
+(Tools and Libraries: ) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 153.85 519.30 Tm
+(Git, GitHub, Postman, Figma, Pillow, Linux CLI) Tj
+ET
+0.060 0.090 0.160 rg
+BT
+/F2 9.70 Tf
+1 0 0 1 50.00 505.10 Tm
+(API Integration: ) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 134.45 505.10 Tm
+(Razorpay API, REST API Integration, OpenAI API, Grok API) Tj
+ET
+0.110 0.310 0.850 rg
+BT
+/F2 12.00 Tf
+1 0 0 1 50.00 484.90 Tm
+(Projects) Tj
+ET
+0.110 0.310 0.850 RG
+0.9 w
+50.00 479.90 m 545.28 479.90 l S
+0.060 0.090 0.160 rg
+BT
+/F2 10.20 Tf
+1 0 0 1 50.00 464.90 Tm
+(Shoppyo - Multi-Vendor E-Commerce Web Application) Tj
+ET
+0.200 0.250 0.330 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 374.68 464.90 Tm
+(Python | Django | MySQL | Razorpay) Tj
+ET
+0.110 0.310 0.850 rg
+BT
+/F2 9.60 Tf
+1 0 0 1 58.00 451.40 Tm
+(-) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.60 Tf
+1 0 0 1 70.00 451.40 Tm
+(Engineered a full-featured multi-vendor e-commerce platform supporting distinct workflows) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.60 Tf
+1 0 0 1 70.00 438.10 Tm
+(for Admins, Sellers, and Customers.) Tj
+ET
+0.110 0.310 0.850 rg
+BT
+/F2 9.60 Tf
+1 0 0 1 58.00 424.80 Tm
+(-) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.60 Tf
+1 0 0 1 70.00 424.80 Tm
+(Designed a relational database architecture supporting dynamic product variants, custom) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.60 Tf
+1 0 0 1 70.00 411.50 Tm
+(attributes, and inventory tracking.) Tj
+ET
+0.110 0.310 0.850 rg
+BT
+/F2 9.60 Tf
+1 0 0 1 58.00 398.20 Tm
+(-) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.60 Tf
+1 0 0 1 70.00 398.20 Tm
+(Integrated Razorpay API for online payments alongside Cash on Delivery \(COD\), Role-Based) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.60 Tf
+1 0 0 1 70.00 384.90 Tm
+(Access Control \(RBAC\), OTP validation, seller dashboard analytics, carts, wishlists, and) Tj
+ET
+0.120 0.160 0.230 rg
+BT
+/F1 9.60 Tf
+1 0 0 1 70.00 371.60 Tm
+(notifications.) Tj
+ET
+0.110 0.310 0.850 rg
+BT
+/F2 12.00 Tf
+1 0 0 1 50.00 352.30 Tm
+(Education) Tj
+ET
+0.110 0.310 0.850 RG
+0.9 w
+50.00 347.30 m 545.28 347.30 l S
+0.060 0.090 0.160 rg
+BT
+/F2 10.20 Tf
+1 0 0 1 50.00 332.30 Tm
+(Master of Computer Applications \(MCA\)) Tj
+ET
+0.200 0.250 0.330 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 487.38 332.30 Tm
+(2026 - 2028) Tj
+ET
+0.320 0.380 0.480 rg
+BT
+/F3 9.30 Tf
+1 0 0 1 50.00 318.80 Tm
+(Currently Pursuing) Tj
+ET
+0.060 0.090 0.160 rg
+BT
+/F2 10.20 Tf
+1 0 0 1 50.00 304.80 Tm
+(Bachelor of Commerce with Computer Applications) Tj
+ET
+0.200 0.250 0.330 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 487.38 304.80 Tm
+(2022 - 2025) Tj
+ET
+0.320 0.380 0.480 rg
+BT
+/F3 9.30 Tf
+1 0 0 1 50.00 291.30 Tm
+(Bharata Mata College, Thrikkakara, Ernakulam) Tj
+ET
+0.110 0.310 0.850 rg
+BT
+/F2 12.00 Tf
+1 0 0 1 50.00 271.30 Tm
+(Certifications & Achievements) Tj
+ET
+0.110 0.310 0.850 RG
+0.9 w
+50.00 266.30 m 545.28 266.30 l S
+0.060 0.090 0.160 rg
+BT
+/F2 10.20 Tf
+1 0 0 1 50.00 251.30 Tm
+(Certified Python Fullstack Developer - SMEC Technologies) Tj
+ET
+0.200 0.250 0.330 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 487.38 251.30 Tm
+(2025 - 2026) Tj
+ET
+0.320 0.380 0.480 rg
+BT
+/F3 9.30 Tf
+1 0 0 1 50.00 237.80 Tm
+(NSDC / Skill India Training Partner \(Reg No: SLC/2025/38557 | Cert No: SMT202\)) Tj
+ET
+0.060 0.090 0.160 rg
+BT
+/F2 10.20 Tf
+1 0 0 1 50.00 223.80 Tm
+(Best Performer - MPower Program) Tj
+ET
+0.200 0.250 0.330 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 369.78 223.80 Tm
+(Rajagiri College of Social Sciences) Tj
+ET
+0.320 0.380 0.480 rg
+BT
+/F3 9.30 Tf
+1 0 0 1 50.00 210.30 Tm
+(Recognized for leadership, communication, and consistent performance) Tj
+ET
+0.060 0.090 0.160 rg
+BT
+/F2 10.20 Tf
+1 0 0 1 50.00 196.30 Tm
+(Group 6 Leader - Sahayathra 2026 Social Sanitation Camp) Tj
+ET
+0.200 0.250 0.330 rg
+BT
+/F2 9.80 Tf
+1 0 0 1 462.88 196.30 Tm
+(Wayanad \(6 Days\)) Tj
+ET
+0.320 0.380 0.480 rg
+BT
+/F3 9.30 Tf
+1 0 0 1 50.00 182.80 Tm
+(Led Group 6 team activities and community outreach during the 6-day camp) Tj
+ET
+0.110 0.310 0.850 rg
+BT
+/F2 12.00 Tf
+1 0 0 1 50.00 162.80 Tm
+(Languages) Tj
+ET
+0.110 0.310 0.850 RG
+0.9 w
+50.00 157.80 m 545.28 157.80 l S
+0.120 0.160 0.230 rg
+BT
+/F1 9.80 Tf
+1 0 0 1 50.00 142.80 Tm
+(English, Malayalam, Tamil, Hindi) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [162.17 739.00 189.53 751.50] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://github.com/Annsteve-Jaison2004) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [217.46 739.00 253.94 751.50] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://www.linkedin.com/in/annsteve-jaison-b01858303) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [281.87 739.00 436.91 751.50] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://www.annstevejaison.com) >> >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000302 00000 n 
+0000000374 00000 n 
+0000000445 00000 n 
+0000000518 00000 n 
+0000007523 00000 n 
+0000007701 00000 n 
+0000007894 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+8065
+%%EOF
